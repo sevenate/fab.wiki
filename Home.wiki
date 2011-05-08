@@ -30,6 +30,21 @@ def wiki_rocks(text):
 	return formatter(text)
 }}}
 
+and some other text here on C#:
+
+{{{
+#!csharp
+
+class Test
+{
+    public static void Main()
+    {
+        var a = 0;
+    }
+}
+
+}}}
+
 You can check out the source of this page to see how that's done, and make sure to bookmark [[http://pygments.org/docs/lexers/|the vast library of Pygment lexers]], we accept the 'short name' or the 'mimetype' of anything in there.
 
 Have fun!
