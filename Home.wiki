@@ -2,8 +2,6 @@
 
 [[Documentation|Documentation]]
 
-* This wiki uses the [[http://www.wikicreole.org/|Creole]] syntax, and is fully compatible with the 1.0 specification.
-* Wiki pages are normal files, with the .wiki extension. You can edit them locally, as well as creating new ones.
 * Bookmark [[http://pygments.org/docs/lexers/|the vast library of Pygment lexers]], we accept the 'short name' or the 'mimetype' of anything in there.
 
 {{{
