@@ -50,14 +50,20 @@
 
 === Back end ===
 
-* [[https://bitbucket.org/sevenate/fab/wiki/DatabaseDesignerDiagram_2011-03-14.png|Database Design diagram]], 2011-03-14 (see also [[http://homepages.tcp.co.uk/~m-wigley/gc_wp_ded.html|Double Entry Accounting in a Relational Database]])
-* [[https://bitbucket.org/sevenate/fab/wiki/EntityDesignerDiagram_2011-03-14.png|Entity Framework model diagram]], 2011-03-14
+* [[https://bitbucket.org/sevenate/fab/wiki/DatabaseDesignerDiagram_2011-03-14.png|Database Design]], 2011-03-14 (see also [[http://homepages.tcp.co.uk/~m-wigley/gc_wp_ded.html|Double Entry Accounting in a Relational Database]])
+* [[https://bitbucket.org/sevenate/fab/wiki/EntityDesignerDiagram_2011-03-14.png|Entity Framework Model]], 2011-03-14
 
 ==== Local Services WSDL ====
 * [[http://thor/Fab/UserService.svc?wsdl]]
 * [[http://thor/Fab/MoneyService.svc?wsdl]]
 
 === Front end ===
-Silverlight client demo: [[http://thor/fab/sl/]]
+Silverlight local demo: [[http://thor/fab/sl/]]
 
-[[Silverlight|Pitfalls]]
+Note: in Firefox launched locally on "thor" host there is an issue with IPv6 DNS resolution. To workaround it you could disable IPv6 DNS resolution for "thor" hostname:
+* Open //about:config// page in Firefox
+* Type **Network.dns.ipv4OnlyDomains** in filter
+* Double click on preference name and enter **thor** as string value
+* Restart Firefox
+
+[[Silverlight|Other silverlight pitfalls]]
