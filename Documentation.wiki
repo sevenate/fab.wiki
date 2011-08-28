@@ -88,8 +88,6 @@ Note: in Firefox launched locally on "thor" host there is an issue with IPv6 DNS
 * Double click on preference name and enter **thor** as string value
 * Restart Firefox
 
-[[Silverlight|Other silverlight pitfalls]]
-
 === Version Scheme ===
 
 **Major.Minor.Hg Revision.Zero**
