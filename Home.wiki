@@ -1,4 +1,3 @@
-== Home ==
-
-[[Documentation|Documentation]]\\
-[[Snippets|Useful code snippets]]
+* [[Documentation|Documentation]]
+* [[Snippets|Useful C# and Xaml code snippets]]
+* [[Silverlight|Silverlight workarounds]]
