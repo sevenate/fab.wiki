@@ -1,3 +1,40 @@
+=== Use Cases ===
+
+* Users
+## **Create new** user
+## **Generate unique login** for user
+## **Authenticate** user by login and password
+## **Update** user password and email
+## **Get** user ID by user login name.
+## **Generate new password** and **send it** to user email
+
+* Administrative
+## **Get all** users
+## **Disable** user
+
+* Accounts
+## **Create new** account for user
+## **Update** account name for user
+## Mark account as **deleted** for user
+## **Get all** accounts for user
+
+* Categories
+## **Create new** category for user
+## **Update** category name for user
+## Mark category as **deleted** for user
+## **Get all** categories for user
+
+* Transactions
+## **Get all** asset types
+## **Get all** journal types
+## **Create new** transaction
+## **Update** transaction price, quantity, comment, category, date, asset type and journal type
+## Mark transaction as **deleted**
+## **Get all** transactions from start to end date for user
+
+* Reports
+## **Get all** transactions from start to end date **by journal type**
+
 === Back end ===
 
 * [[https://bitbucket.org/sevenate/fab/wiki/DatabaseDesignerDiagram_2011-03-14.png|Database Design diagram]], 2011-03-14
