@@ -50,8 +50,14 @@
 
 === Back end ===
 
-* [[https://bitbucket.org/sevenate/fab/wiki/DatabaseDesignerDiagram_2011-03-14.png|Database Design diagram]], 2011-03-14
+* [[https://bitbucket.org/sevenate/fab/wiki/DatabaseDesignerDiagram_2011-03-14.png|Database Design diagram]], 2011-03-14 (see also [[http://homepages.tcp.co.uk/~m-wigley/gc_wp_ded.html|Double Entry Accounting in a Relational Database]])
 * [[https://bitbucket.org/sevenate/fab/wiki/EntityDesignerDiagram_2011-03-14.png|Entity Framework model diagram]], 2011-03-14
 
+==== Local Services WSDL ====
+* [[http://thor/Fab/UserService.svc?wsdl]]
+* [[http://thor/Fab/MoneyService.svc?wsdl]]
+
 === Front end ===
-[[Silverlight|Silverlight]]
+Silverlight client demo: [[http://thor/fab/sl/]]
+
+[[Silverlight|Pitfalls]]
