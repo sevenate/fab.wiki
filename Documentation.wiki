@@ -89,3 +89,17 @@ Note: in Firefox launched locally on "thor" host there is an issue with IPv6 DNS
 * Restart Firefox
 
 [[Silverlight|Other silverlight pitfalls]]
+
+=== Version Scheme ===
+
+**Major.Minor.Hg Revision.Zero**
+
+* **Major**: the major version of the product, changed manually with every product release with a large new feature set.
+* **Minor**: the minor version of the product, changed manually with every minor product release containing some features.
+* **Hg Revision**: the latest source-control revision of the code base used for this build.
+* **Zero**: the last number is 0. If there're more than one builds at the same revision, it is an auto-incremented number.
+
+For example, 1.5.4567.0 means that this is product version 1.5 at HG revision 4567.
+
+Source: [[http://code.dblock.org/ShowPost.aspx?id=19|Product/Build Versioning with MSBuild]]
+Also was useful for fixing defects in MSBuild.Community.Tasks.Version - [[http://www.sedodream.com/PermaLink,guid,29c564ee-05ed-47e3-b2bb-fe6b05b623c6.aspx|How to debug MSBuild tasks]]
