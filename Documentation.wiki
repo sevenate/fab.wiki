@@ -57,6 +57,28 @@
 * [[http://thor/Fab/UserService.svc?wsdl]]
 * [[http://thor/Fab/MoneyService.svc?wsdl]]
 
+==== Installation under IIS 7.5 ====
+#  Create new application pool named **FabPool** with "Integrated" pipeline mode and .NET Framework v4.0. Note that identity for this pool should be default - **ApplicationPoolIdentity**
+#  Create new application named **fab** and set previously created **FabPool** for it
+#  Attach **FAB\App_Data\Database.mdf** to the MS SQL Server. Use **SQL Server Managment Studio** for this. Note that **User Instance** in the connection string in Web.config should be **False** for attached database
+#  Configure SQL user access permissions for **FabPool** identity
+** Open **SQL Management Studio**, connect to your local machine as an admin.
+** Expand the **Security** branch.
+** Right click on **Logins** and select **New Login**
+** Into the **Login Name** field, type **IIS APPPOOL\FabPool**. Do NOT click the search button. The user profile dosn't actually exist on the local machine, it's dynamically created on demand.
+** On **Server Roles** page check **sysadmin** server role.
+
+Note, that it should be //ONLY// required to setup **User Mapping** for the attached database as **db_owner** and //NOT// **sysadmin** server role, but for some reason it's not working.
+
+Source:
+
+* [[http://stackoverflow.com/questions/454497/iis7-sql-2008-and-asp-net-mvc-security|IIS7, SQL 2008 and ASP.NET MVC security]]
+* [[http://devilswork.wordpress.com/2009/01/28/login-failed-for-user-networkservice/|Login Failed For user NetWorkService]]
+* [[http://learn.iis.net/page.aspx/624/application-pool-identities/|Application Pool Identities]]
+* [[http://social.msdn.microsoft.com/Forums/en-US/sqlsecurity/thread/bd7e0bd7-9020-4870-b33c-8545c8a8c585|Using IIS AppPool\DefaultAppPool to access SQL Server]]
+
+Also how to give required permissions to IIS 7.5 from command line: **icacls D:\Hosted /grant "IIS APPPOOL\DefaultAppPool":(OI)(CI)(RX)**
+
 === Front end ===
 Silverlight local demo: [[http://thor/fab/sl/]]
 
