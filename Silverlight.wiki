@@ -1,0 +1,2 @@
+=== Fix IE vertical scroll bar visibility ===
+For //html// and //body// tags change css property //overflow// value from default **auto** to **hidden** ([[http://forums.silverlight.net/forums/p/88021/265858.aspx|source]])
