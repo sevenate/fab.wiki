@@ -1,5 +1,4 @@
 === Use Cases ===
-
 * Users
 ## **Create new** user
 ## **Generate unique login** for user
@@ -34,6 +33,20 @@
 
 * Reports
 ## **Get all** transactions from start to end date **by journal type**
+
+
+=== Business Entities ===
+
+|=Entity|=Attribute|=Type and Length|=Allow Null|
+|User|Login|**50** Unicode chars|-|
+||Password|**256** Unicode chars|-|
+||Email|**256** Unicode chars|Yes|
+|Account|Name|**50**|-|
+|Category|Name|**50**|-|
+|Transaction|Quantity|Small Money|Yes|
+||Price|Money|Yes|
+||Comment|**256** Unicode chars|Yes|
+||Category||Yes|
 
 === Back end ===
 
