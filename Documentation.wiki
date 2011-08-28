@@ -4,3 +4,5 @@
 {{DatabaseDesignerDiagram_2011-03-14.png|Database}}
 == Entity Framework Model ==
 {{EntityDesignerDiagram_2011-03-14.png|EF Model}}
+== Client ==
+[[Silvelight|Silverlight issues]]
