@@ -1,6 +1,6 @@
 == Home ==
 
-[[Documentation|Documentation]]
+[[Documentation|Documentation]]\\
 [[Snippets|Useful code snippets]]
 
 * Bookmark [[http://pygments.org/docs/lexers/|the vast library of Pygment lexers]], we accept the 'short name' or the 'mimetype' of anything in there.
