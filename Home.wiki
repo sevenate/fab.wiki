@@ -1,3 +1,4 @@
 * [[Documentation|Documentation]]
+* [[Changelog|Changelog]]
 * [[Snippets|Useful C# and Xaml code snippets]]
 * [[Silverlight|Silverlight workarounds]]
