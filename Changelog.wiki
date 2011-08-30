@@ -1,0 +1,16 @@
+=== Changelog ===
+
+**0.1** (2011-08-29)
+
+* **Added**: Basic user authentication (no registration yet)
+* **Added**: Create new account for user (all _UAH_ for now)
+* **Added**: Create new income/expense posting in account
+* **Added**: Create new transfer posting in account
+* **Added**: Update income/expense posting
+* **Added**: Update transfer posting (still have some issues)
+* **Added**: Delete income/expense posting
+* **Added**: Delete transfer posting
+* **Added**: Get current account balance
+* **Added**: Get account balance at the specified date
+* **Added**: Get all postings in account for specified time frame ("from date to date")
+* **Added**: Get all categories for user
