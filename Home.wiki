@@ -1,3 +1,4 @@
+* [[Installation|Installation]]
 * [[Documentation|Documentation]]
 * [[Changelog|Changelog]]
 * [[Roadmap|Roadmap]]
