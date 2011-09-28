@@ -1,5 +1,19 @@
 === Changelog ===
 
+**0.2** (2011-09-28)
+
+* **Added**: Specify asset type for new account (only 4 predefined for now)
+* **Added**: Rename account
+* **Added**: Delete account
+* **Added**: Create new category
+* **Added**: Rename category and change category type ("income/expense/common")
+* **Added**: Delete category
+* **Added**: Background operation indicator
+* **Added**: Counters for accounts and categories dashboards
+* **Fixed**: Initial "current date" was not selected in calender
+* **Fixed**: For income/expense category list now filtered by category type
+* **Fixed**: Account "first" and "last" date now updates correctly after posting edit/delete
+
 **0.1** (2011-08-29)
 
 * **Added**: Basic user authentication (no registration yet)
