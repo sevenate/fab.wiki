@@ -3,4 +3,4 @@
 * [[Changelog|Changelog]]
 * [[Roadmap|Roadmap]]
 * [[Snippets|Useful C# and Xaml code snippets]]
-* [[Silverlight|Silverlight workarounds]]
+* [[Silverlight|Silverlight tips]]
