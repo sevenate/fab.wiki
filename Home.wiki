@@ -2,5 +2,5 @@
 * [[Documentation|Documentation]]
 * [[Changelog|Changelog]]
 * [[Roadmap|Roadmap]]
-* [[Snippets|Useful C# and Xaml code snippets]]
+* [[Snippets|C# and Xaml code snippets]]
 * [[Silverlight|Silverlight tips]]
