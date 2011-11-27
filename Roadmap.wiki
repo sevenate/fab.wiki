@@ -27,3 +27,9 @@ Targeted **March 2012**
 Targeted **April 2012**
 
 <<milestone 0.8>>
+
+----
+
+Targeted **May 2012**
+
+<<milestone 0.9>>
