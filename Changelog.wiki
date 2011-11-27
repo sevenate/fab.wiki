@@ -1,5 +1,20 @@
 === Changelog ===
 
+**0.3** (2011-11-28)
+
+* **Major changes**: Moved from SQL Server 2008 to SQL CE 4.0 with personal database per user
+* **Added**: Connection between client and server now fully secured via HTTPS
+* **Added**: Every service call now authenticated with username credentials
+* **Added**: Store hashes from password in database instead of password itself
+* **Added**: Logging and exception handling
+* **Added**: "Today" button in filter calendar
+* **Added**: Site favorite icon
+* **Added**: Custom-branded client loader
+* **Changed**: Minor UI clean up.
+
+* **Internal**: Web config transformation for production
+* **Internal**: Hosting-aware WCF reference in client
+
 **0.2** (2011-09-28)
 
 * **Added**: Asset type support for new account (only 4 predefined for now)
