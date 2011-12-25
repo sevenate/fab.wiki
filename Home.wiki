@@ -4,3 +4,4 @@
 * [[Roadmap|Roadmap]]
 * [[Snippets|C# and Xaml code snippets]]
 * [[Silverlight|Silverlight tips]]
+* [[WPF|WPF tips]]
