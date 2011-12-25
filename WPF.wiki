@@ -1,3 +1,5 @@
+== How to add behavior from style ==
+
 * [[http://stackoverflow.com/questions/1647815/how-to-add-a-blend-behavior-in-a-style-setter|How to add a Blend Behavior in a Style Setter]]
 * [[http://www.livingagile.com/Blog/July-2010/Attaching-Behaviors-from-the-Expression-Blend-SDK-|Attaching Behaviors from the Expression Blend SDK]]
 
