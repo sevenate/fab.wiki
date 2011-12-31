@@ -1,11 +1,5 @@
 === Roadmap ===
 
-Targeted **December 2011**
-
-<<milestone 0.4>>
-
-----
-
 Targeted **January 2012**
 
 <<milestone 0.5>>
