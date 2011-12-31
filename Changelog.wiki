@@ -1,4 +1,12 @@
 === Changelog ===
+**0.4** (2011-12-29)
+* **Added**: Registration UI
+* **Added**: Show download xap file progress (in bytes)
+* **Added**: Text fields select all text on focus
+* **Added**: Upgraded minimum required version to Silverlight 5
+* **Added**: Tooltip with full posting comment text on hover
+* **Fixed**: Incorrect balance after posting update
+* **Fixed**: Minor UI and usability issues
 
 **0.3** (2011-11-28)
 
