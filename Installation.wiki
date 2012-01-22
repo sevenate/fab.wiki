@@ -5,7 +5,9 @@ Microsoft Expression Blend Preview for Silverlight 5]] to get **Microsoft.Expres
 
 # Install [[http://silverlight.codeplex.com/|Silverlight 5 Toolkit]] to get a few other assemblies with commonly used controls
 
-# Install [[http://www.microsoft.com/download/en/details.aspx?displaylang=en&id=11877 | Microsoft Ribbon for WPF October 2010]]
+# Install [[http://www.microsoft.com/download/en/details.aspx?displaylang=en&id=11877 | Microsoft Ribbon for WPF October 2010]] for ribbon in management application
+
+# Install [[http://wpf.codeplex.com/releases/view/40535 | WPF Toolkit - February 2010 Release]] for charts in management application
 
 # Get the latest source code
 
