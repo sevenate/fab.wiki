@@ -1,4 +1,9 @@
 === Changelog ===
+**0.5** (2012-02-20)
+* **Added**: Admin tool for user management: update user record, personal DB maintenance etc.
+* **Added**: Basic search posting (by text in comments/note text field, account and date range)
+* **Added**: Main site "under construction" with atom feed
+
 **0.4** (2011-12-29)
 * **Added**: Registration UI
 * **Added**: Show download xap file progress (in bytes)
