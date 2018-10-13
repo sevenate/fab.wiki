@@ -1,1 +1,7 @@
-Welcome to the fab wiki!
+* [[Installation|Building source and installation]]
+* [[Documentation|Documentation]]
+* [[Changelog|Changelog]]
+* [[Roadmap|Roadmap]]
+* [[Snippets|C# and Xaml code snippets]]
+* [[Silverlight|Silverlight tips]]
+* [[WPF|WPF tips]]
