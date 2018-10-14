@@ -43,9 +43,11 @@
 
 # Business Entities
 
-|=Entity|=Attribute|=Type and Length|=Allow Null|
-|User|Login|**50** Unicode chars|-|
-||Password|**256** Unicode chars|-|
+| Entity | Attribute | Type and Length | Allow Null |
+| -------| --------- | --------------- | ---------- |
+| User   | Login     | **50** Unicode chars| -      |
+|        | Password  |**256** Unicode chars| -      |
+
 ||Email|**256** Unicode chars|Yes|
 |Account|Name|**50**|-|
 |Category|Name|**50**|-|
