@@ -1,41 +1,47 @@
-=== Use Cases ===
-* Users
-## **Create new** user
-## **Generate unique login** for user
-## **Authenticate** user by login and password
-## **Update** user password and email
-## **Get** user ID by user login name.
-## **Generate new password** and **send it** to user email
+# Use Cases
+ 
+## 1. Users
 
-* Administrative
-## **Get all** users
-## **Disable** user
+1. **Create new** user
+2. **Generate unique login** for user
+3. **Authenticate** user by login and password
+4. **Update** user password and email
+5. **Get** user ID by user login name.
+6. **Generate new password** and **send it** to user email
 
-* Accounts
-## **Create new** account for user
-## **Update** account name for user
-## Mark account as **deleted** for user
-## **Get all** accounts for user
+## 2. Administrative
 
-* Categories
-## **Create new** category for user
-## **Update** category name for user
-## Mark category as **deleted** for user
-## **Get all** categories for user
+1. **Get all** users
+2. **Disable** user
 
-* Transactions
-## **Get all** asset types
-## **Get all** journal types
-## **Create new** transaction
-## **Update** transaction price, quantity, comment, category, date, asset type and journal type
-## Mark transaction as **deleted**
-## **Get all** transactions from start to end date for user
+## 3. Accounts
 
-* Reports
-## **Get all** transactions from start to end date **by journal type**
+1. **Create new** account for user
+2. **Update** account name for user
+3. Mark account as **deleted** for user
+4. **Get all** accounts for user
 
+## 4. Categories
 
-=== Business Entities ===
+1. **Create new** category for user
+2. **Update** category name for user
+3. Mark category as **deleted** for user
+4. **Get all** categories for user
+
+## 5. Transactions
+
+1. **Get all** asset types
+2. **Get all** journal types
+3. **Create new** transaction
+4. **Update** transaction price, quantity, comment, category, date, asset type and journal type
+5. Mark transaction as **deleted**
+6. **Get all** transactions from start to end date for user
+
+## 6. Reports
+
+1. **Get all** transactions from start to end date **by journal type**
+
+# Business Entities
 
 |=Entity|=Attribute|=Type and Length|=Allow Null|
 |User|Login|**50** Unicode chars|-|
