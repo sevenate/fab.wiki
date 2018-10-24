@@ -12,17 +12,17 @@ and in C# view-model:
 
     public enum DateRange
     {
-	    [Description("Day")]
-	    Day = 1,
+	[Description("Day")]
+	Day = 1,
 
-            [Description("4 Days")]
-	    FourDays = 4,
+        [Description("4 Days")]
+	FourDays = 4,
 
-	    [Description("Week")]
-	    Week = 7,
+        [Description("Week")]
+	Week = 7,
 
-            [Description("Month")]
-	    Month = -1, // "30" could confuse, cause why not "31" or "28"?
+        [Description("Month")]
+	Month = -1, // "30" could confuse, cause why not "31" or "28"?
     }
 
     public EnumWrapperList<DateRange> Intervals { get; private set; }
