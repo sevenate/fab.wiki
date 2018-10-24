@@ -1,10 +1,9 @@
-== How to add behavior from style ==
+## How to add behavior from style
 
-* [[http://stackoverflow.com/questions/1647815/how-to-add-a-blend-behavior-in-a-style-setter|How to add a Blend Behavior in a Style Setter]]
-* [[http://www.livingagile.com/Blog/July-2010/Attaching-Behaviors-from-the-Expression-Blend-SDK-|Attaching Behaviors from the Expression Blend SDK]]
+* [How to add a Blend Behavior in a Style Setter](http://stackoverflow.com/questions/1647815/how-to-add-a-blend-behavior-in-a-style-setter)
+* [Attaching Behaviors from the Expression Blend SDK](http://www.livingagile.com/Blog/July-2010/Attaching-Behaviors-from-the-Expression-Blend-SDK-)
 
-{{{
-#!c#
+```c#
 
 using System.Windows;
 using System.Windows.Interactivity;
@@ -84,10 +83,9 @@ namespace Fab.Client.Framework.Behaviors
 		#endregion
 	}
 }
-}}}
+```
 
-{{{
-#!c#
+```c#
 
 using System.Windows.Interactivity;
 
@@ -106,17 +104,15 @@ namespace Fab.Client.Framework.Behaviors
 		#endregion
 	}
 }
-}}}
+```
 
-{{{
-#!c#
+```c#
 
 xmlns:WPF="clr-namespace:LivingAgile.Common.WPF"
 
-}}}
+```
 
-{{{
-#!xml
+```xml
 
 <Style TargetType="{x:Type Button}">
   <Setter Property="WPF:StylizedBehaviors.Behaviors">
@@ -128,4 +124,4 @@ xmlns:WPF="clr-namespace:LivingAgile.Common.WPF"
   </Setter>
 </Style>
 
-}}}
+```
