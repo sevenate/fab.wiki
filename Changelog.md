@@ -1,5 +1,3 @@
-# Changelog
-
 **0.5** (2012-02-20)
 * **Added**: Admin tool for user management: update user record, personal DB maintenance etc.
 * **Added**: Basic search for posting: by text in "Comment" field, account scoped and date range
