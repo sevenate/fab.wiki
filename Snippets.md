@@ -41,6 +41,7 @@ public DateRange SelectedDateRange
 	NotifyOfPropertyChange(() => SelectedDateRange);
    }
 }
+```
 
 # MDI with Caliburn
 
