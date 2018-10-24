@@ -70,19 +70,22 @@ See also [Double Entry Accounting in a Relational Database](http://homepages.tcp
 ![Entity Framework Model](https://github.com/sevenate/fab/wiki/EntityDesignerDiagram_2011-03-14.png)
 
 # Local Services WSDL
-* [[http://thor/Fab/UserService.svc?wsdl]]
-* [[http://thor/Fab/MoneyService.svc?wsdl]]
 
-=== Front end ===
-Silverlight local demo: [[http://thor/fab/sl/]]
+* http://thor/Fab/UserService.svc?wsdl]
+* http://thor/Fab/MoneyService.svc?wsdl
+
+# Front end
+
+Silverlight local demo: http://thor/fab/sl/
 
 Note: in Firefox launched locally on "thor" host there is an issue with IPv6 DNS resolution. To workaround it you could disable IPv6 DNS resolution for "thor" hostname:
-* Open //about:config// page in Firefox
-* Type **Network.dns.ipv4OnlyDomains** in filter
-* Double click on preference name and enter **thor** as string value
-* Restart Firefox
 
-=== Version Scheme ===
+1. Open //about:config// page in Firefox
+2. Type **Network.dns.ipv4OnlyDomains** in filter
+3. Double click on preference name and enter **thor** as string value
+4. Restart Firefox
+
+# Version Scheme
 
 **Major.Minor.Hg Revision.Zero**
 
@@ -93,5 +96,6 @@ Note: in Firefox launched locally on "thor" host there is an issue with IPv6 DNS
 
 For example, 1.5.4567.0 means that this is product version 1.5 at HG revision 4567.
 
-Source: [[http://code.dblock.org/ShowPost.aspx?id=19|Product/Build Versioning with MSBuild]]\\
-Also was useful for fixing defects in MSBuild.Community.Tasks.Version - [[http://www.sedodream.com/PermaLink,guid,29c564ee-05ed-47e3-b2bb-fe6b05b623c6.aspx|How to debug MSBuild tasks]]
+Source: [Product/Build Versioning with MSBuild](http://code.dblock.org/ShowPost.aspx?id=19)
+
+Also was useful for fixing defects in MSBuild.Community.Tasks.Version - [How to debug MSBuild tasks](http://www.sedodream.com/PermaLink,guid,29c564ee-05ed-47e3-b2bb-fe6b05b623c6.aspx)
