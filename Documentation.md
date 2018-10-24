@@ -43,25 +43,33 @@
 
 # Business Entities
 
-| Entity | Attribute | Type and Length | Allow Null |
-| -------| --------- | --------------- | ---------- |
-| User   | Login     | **50** Unicode chars| -      |
-|        | Password  |**256** Unicode chars| -      |
+| Entity      | Attribute | Type and Length       | Allow Null |
+| ----------- | --------- | --------------------- | ---------- |
+| User        | Login     |  **50** Unicode chars |     -      |
+|             | Password  | **256** Unicode chars |     -      |
+|             | Email     | **256** Unicode chars |    Yes     |
+| Account     | Name      | **50**                |     -      |
+| Category    | Name      | **50**                |     -      |
+| Transaction | Quantity  | Small Money           |    Yes     |
+|             | Price     | Money                 |    Yes     |
+|             | Comment   | **256** Unicode chars |    Yes     |
+|             | Category  |                       |    Yes     |
 
-||Email|**256** Unicode chars|Yes|
-|Account|Name|**50**|-|
-|Category|Name|**50**|-|
-|Transaction|Quantity|Small Money|Yes|
-||Price|Money|Yes|
-||Comment|**256** Unicode chars|Yes|
-||Category||Yes|
+# Back end 
 
-=== Back end ===
+Last updated: 2011-03-14
 
-* [[https://bitbucket.org/sevenate/fab/wiki/DatabaseDesignerDiagram_2011-03-14.png|Database Design]], 2011-03-14 (see also [[http://homepages.tcp.co.uk/~m-wigley/gc_wp_ded.html|Double Entry Accounting in a Relational Database]])
-* [[https://bitbucket.org/sevenate/fab/wiki/EntityDesignerDiagram_2011-03-14.png|Entity Framework Model]], 2011-03-14
+## Database Design
 
-==== Local Services WSDL ====
+![Database Designer Diagram](https://github.com/sevenate/fab/wiki/DatabaseDesignerDiagram_2011-03-14.png)
+
+See also [Double Entry Accounting in a Relational Database](http://homepages.tcp.co.uk/~m-wigley/gc_wp_ded.html)
+
+## Entity Framework Model
+
+![Entity Framework Model](https://github.com/sevenate/fab/wiki/EntityDesignerDiagram_2011-03-14.png)
+
+# Local Services WSDL
 * [[http://thor/Fab/UserService.svc?wsdl]]
 * [[http://thor/Fab/MoneyService.svc?wsdl]]
 
