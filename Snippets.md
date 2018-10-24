@@ -46,7 +46,7 @@ public DateRange SelectedDateRange
 
 In XAML view:
 
-```xml    
+```xml
 <ListBox x:Name="Items"
          HorizontalContentAlignment="Stretch">
 </ListBox>
