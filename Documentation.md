@@ -63,7 +63,7 @@ Last updated: 2011-03-14
 
 ![Database Designer Diagram](https://github.com/sevenate/fab/wiki/DatabaseDesignerDiagram_2011-03-14.png)
 
-See also [Double Entry Accounting in a Relational Database](http://homepages.tcp.co.uk/~m-wigley/gc_wp_ded.html)
+See also [Double Entry Accounting in a Relational Database](https://medium.com/@RobertKhou/double-entry-accounting-in-a-relational-database-2b7838a5d7f8)
 
 ## Entity Framework Model
 
